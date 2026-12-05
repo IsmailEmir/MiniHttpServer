@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.3.0"/>
+        <PackageReference Include="MSTest.TestAdapter" Version="4.1.0"/>
+        <PackageReference Include="MSTest.TestFramework" Version="4.1.0"/>
+        <PackageReference Include="Npgsql" Version="10.0.3"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\MiniHttpServer\MiniHttpServer.csproj"/>
+        <ProjectReference Include="..\MiniHttpServer.Framework\MiniHttpServer.Framework.csproj"/>
+        <ProjectReference Include="..\MiniHttpServer.ORM\MiniHttpServer.ORM.csproj"/>
+        <ProjectReference Include="..\MiniHttpServer.HtmlTemplating\MiniHttpServer.HtmlTemplating.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Content Include="..\MiniHttpServer\wwwroot\**\*"
+                 Link="wwwroot\%(RecursiveDir)%(Filename)%(Extension)"
+                 CopyToOutputDirectory="PreserveNewest"/>
+    </ItemGroup>
+
+</Project>

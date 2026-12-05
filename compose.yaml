@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgres:17
+    container_name: swu_database
+    environment:
+      POSTGRES_DB: swu_schema_test
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./MiniHttpServer/Application/Database/Sql/CreateDatabase.sql:/docker-entrypoint-initdb.d/01-create-database.sql:ro
+      - ./MiniHttpServer/Application/Database/seed_swu_cards.sql:/docker-entrypoint-initdb.d/02-seed-swu-cards.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d swu_schema_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: swu_application
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

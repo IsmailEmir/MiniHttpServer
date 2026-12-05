@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet">
+    <link href="admin.css" rel="stylesheet">
+    <title>Администрирование SWU</title>
+</head>
+<body>
+<header>
+    <h1>Панель администратора</h1>
+    <div>
+        <a href="/">Открыть каталог</a>
+        <form action="/auth/logout" method="POST" style="display:inline; margin-left:16px">
+            <button type="submit">Выйти</button>
+        </form>
+    </div>
+</header>
+
+<main>
+    <section>
+        <h2>Карты</h2>
+        <button id="reload">Обновить список</button>
+        <button class="secondary" id="create">Новая карта</button>
+        <p id="count">Загрузка...</p>
+        <div id="cards"></div>
+    </section>
+
+    <section>
+        <h2 id="editor-title">Редактор карты</h2>
+        <p id="editor-hint">Выберите карту слева или создайте новую.</p>
+
+        <form id="cardForm">
+            <input id="field-Id" type="hidden">
+
+            <div class="tab-group">
+                <h3 class="tab-header">Основная информация</h3>
+
+                <div class="form-group">
+                    <label for="field-CardNumber">Номер карты <span class="required"></span></label>
+                    <input id="field-CardNumber" min="1" name="CardNumber" required type="number">
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Title">Название <span class="required"></span></label>
+                    <input id="field-Title" maxlength="200" name="Title" required type="text">
+                    <div class="field-hint">Максимум 200 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Subtitle">Подзаголовок</label>
+                    <input id="field-Subtitle" maxlength="200" name="Subtitle" type="text">
+                    <div class="field-hint">Максимум 200 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Artist">Художник <span class="required"></span></label>
+                    <input id="field-Artist" maxlength="100" name="Artist" required type="text">
+                    <div class="field-hint">Максимум 100 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-CardUid">CardUid <span class="required"></span></label>
+                    <input id="field-CardUid" maxlength="50" name="CardUid" required type="text">
+                    <div class="field-hint">Максимум 50 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-SerialCode">Серийный код</label>
+                    <input id="field-SerialCode" maxlength="20" name="SerialCode" type="text">
+                    <div class="field-hint">Максимум 20 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Locale">Язык (Locale)</label>
+                    <input id="field-Locale" maxlength="10" name="Locale" type="text" value="en">
+                    <div class="field-hint">Максимум 10 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Rarity">Редкость</label>
+                    <input id="field-Rarity" maxlength="60" name="Rarity" type="text">
+                    <div class="field-hint">Максимум 60 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Arena">Арена</label>
+                    <input id="field-Arena" maxlength="60" name="Arena" type="text">
+                    <div class="field-hint">Максимум 60 символов</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-CardCount">Количество в наборе <span class="required"></span></label>
+                    <input id="field-CardCount" min="1" name="CardCount" required type="number" value="1">
+                    <div class="field-hint">Минимум 1</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-PublishedAt">Дата публикации</label>
+                    <input id="field-PublishedAt" name="PublishedAt" type="datetime-local">
+                </div>
+            </div>
+
+            <div class="tab-group">
+                <h3 class="tab-header">Характеристики</h3>
+
+                <div class="form-group">
+                    <label for="field-Cost">Стоимость</label>
+                    <input id="field-Cost" min="0" name="Cost" type="number">
+                    <div class="field-hint">Неотрицательное число</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Hp">HP</label>
+                    <input id="field-Hp" min="0" name="Hp" type="number">
+                    <div class="field-hint">Неотрицательное число</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Power">Сила</label>
+                    <input id="field-Power" min="0" name="Power" type="number">
+                    <div class="field-hint">Неотрицательное число</div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input id="field-Unique" name="Unique" type="checkbox">
+                    <label for="field-Unique">Уникальная карта</label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input id="field-Hyperspace" name="Hyperspace" type="checkbox">
+                    <label for="field-Hyperspace">Гиперпространство</label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input id="field-Showcase" name="Showcase" type="checkbox">
+                    <label for="field-Showcase">Витрина</label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input id="field-HasFoil" name="HasFoil" type="checkbox">
+                    <label for="field-HasFoil">Фольгированная</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-UpgradePower">Улучшение силы</label>
+                    <input id="field-UpgradePower" min="0" name="UpgradePower" type="number">
+                    <div class="field-hint">Неотрицательное число</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-UpgradeHp">Улучшение HP</label>
+                    <input id="field-UpgradeHp" min="0" name="UpgradeHp" type="number">
+                    <div class="field-hint">Неотрицательное число</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-TypeId">ID типа</label>
+                    <input id="field-TypeId" min="0" name="TypeId" type="number">
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Type2Id">ID типа 2</label>
+                    <input id="field-Type2Id" min="0" name="Type2Id" type="number">
+                </div>
+
+                <div class="form-group">
+                    <label for="field-ExpansionId">ID набора</label>
+                    <input id="field-ExpansionId" min="0" name="ExpansionId" type="number">
+                </div>
+
+                <div class="form-group">
+                    <label for="field-VariantOfId">ID базовой карты (вариант от)</label>
+                    <input id="field-VariantOfId" min="0" name="VariantOfId" type="number">
+                </div>
+            </div>
+            <div class="tab-group">
+                <h3 class="tab-header">Дополнительные параметры</h3>
+
+                <div class="form-group">
+                    <label for="field-CreatedAt">Дата создания (только чтение)</label>
+                    <input id="field-CreatedAt" name="CreatedAt" readonly type="datetime-local">
+                </div>
+
+                <div class="form-group">
+                    <label for="field-UpdatedAt">Дата обновления (только чтение)</label>
+                    <input id="field-UpdatedAt" name="UpdatedAt" readonly type="datetime-local">
+                </div>
+            </div>
+
+            <div class="tab-group">
+                <h3 class="tab-header">Текст и изображения</h3>
+
+                <div class="form-group">
+                    <label for="field-CardImageUrl">URL изображения карты</label>
+                    <div style="display:flex; gap:10px; align-items:flex-start;">
+                        <input id="field-CardImageUrl" name="CardImageUrl" style="flex:1;" type="url">
+                        <div class="image-preview-container">
+                            <div class="image-preview empty" id="preview-CardImageUrl">Нет превью</div>
+                        </div>
+                    </div>
+                    <div class="field-hint">Ссылка на изображение лицевой стороны карты</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-CardBackImageUrl">URL изображения рубашки</label>
+                    <div style="display:flex; gap:10px; align-items:flex-start;">
+                        <input id="field-CardBackImageUrl" name="CardBackImageUrl" style="flex:1;" type="url">
+                        <div class="image-preview-container">
+                            <div class="image-preview empty" id="preview-CardBackImageUrl">Нет превью</div>
+                        </div>
+                    </div>
+                    <div class="field-hint">Ссылка на изображение рубашки карты</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-Text">Текст карты (plain text)</label>
+                    <textarea id="field-Text" name="Text" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-TextStyled">Текст карты (HTML, Quill)</label>
+                    <div class="quill-container" id="editor-TextStyled"></div>
+                    <div class="field-hint">Отредактируйте текст карты с помощью визуального редактора</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-DeployBox">Текст desploi-блока (plain text)</label>
+                    <textarea id="field-DeployBox" name="DeployBox" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-DeployBoxStyled">HTML desploi-блока (Quill)</label>
+                    <div class="quill-container" id="editor-DeployBoxStyled"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-EpicAction">Текст эпического действия (plain text)</label>
+                    <textarea id="field-EpicAction" name="EpicAction" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="field-EpicActionStyled">HTML эпического действия (Quill)</label>
+                    <div class="quill-container" id="editor-EpicActionStyled"></div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="save" type="button">Сохранить</button>
+                <button class="danger" disabled id="delete" type="button">Удалить</button>
+            </div>
+        </form>
+
+        <p id="status"></p>
+    </section>
+
+    <section>
+        <h2>Экспансии</h2>
+        <button id="expansionReload">Обновить список</button>
+        <button class="secondary" id="expansionCreate">Новая экспансия</button>
+        <p id="expansionCount">Загрузка...</p>
+        <div id="expansions"></div>
+        <form id="expansionForm">
+            <div class="form-group">
+                <label for="field-ExpansionName">Название <span class="required"></span></label>
+                <input id="field-ExpansionName" maxlength="100" name="Name" required type="text">
+                <div class="field-hint">Максимум 100 символов</div>
+            </div>
+            <div class="form-group">
+                <label for="field-ExpansionCode">Код <span class="required"></span></label>
+                <input id="field-ExpansionCode" maxlength="20" name="Code" required type="text">
+                <div class="field-hint">Максимум 20 символов, уникальное</div>
+            </div>
+            <div class="form-group">
+                <label for="field-ExpansionReleasedAt">Дата выхода</label>
+                <input id="field-ExpansionReleasedAt" name="ReleasedAt" type="date">
+            </div>
+            <div class="form-group">
+                <label for="field-ExpansionDescription">Описание</label>
+                <textarea id="field-ExpansionDescription" name="Description" rows="3"></textarea>
+                <div class="field-hint">Опциональное поле</div>
+            </div>
+            <div class="action-buttons">
+                <button id="expansionSave" type="submit">Сохранить</button>
+            </div>
+        </form>
+        <p id="expansionStatus"></p>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

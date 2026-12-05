@@ -1,0 +1,9 @@
+{
+  "Port": 8080,
+  "Path": "connection",
+  "ConnectionString": "Host=localhost;Port=5436;Database=swu_schema_test;Username=postgres;Password=postgres;",
+  "AdminEmail": "admin@local.ru",
+  "AdminHash": "",
+  "AdminSalt": "",
+  "AdminPasswordIterations": 600000
+}

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Star Wars: Unlimited | Card List</title>
+    <link href="styles.css" rel="stylesheet">
+    <link href="/src/favicon.ico" rel="icon" type="image/x-icon">
+    <script src="scripts.js" type="module"></script>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link
+            href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header__container container">
+
+        <div class="header__top">
+            <a class="header__logo" href="#">
+                <img alt="Star Wars: Unlimited logo" class="header__logo-img" src="src/logo.png">
+            </a>
+
+            <nav aria-label="Main navigation" class="header__nav">
+                <ul class="header__nav-list-left">
+                    <li class="header__nav-item"><a class="header__nav-link" href="#"><span>Game</span>
+                        <svg aria-hidden="true" class="nav-arrow" data-slot="icon"
+                             fill="currentColor"
+                             viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                  d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
+                                  fill-rule="evenodd"></path>
+                        </svg>
+                    </a></li>
+                    <li class="header__nav-item"><a class="header__nav-link" href="#"><span>Events</span>
+                        <svg aria-hidden="true" class="nav-arrow" data-slot="icon"
+                             fill="currentColor"
+                             viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                  d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
+                                  fill-rule="evenodd"></path>
+                        </svg>
+                    </a></li>
+                    <li class="header__nav-item"><a class="header__nav-link" href="#"><span>News</span></a></li>
+                </ul>
+                <ul class="header__nav-list-right">
+                    <li class="header__nav-item"><a class="header__nav-link" href="#">
+                        <svg class="gray-logo" fill="none" height="16" name="eventLocator" viewBox="0 0 144 144"
+                             width="16">
+                            <path class="cls-1"
+                                  d="m93.27,74.18l-21.27,39.06-21.27-39.06h42.54m10.1-6h-62.74l31.37,57.61,31.37-57.61h0Z"></path>
+                            <path class="cls-1"
+                                  d="m72,26.21c13.99,0,25.37,11.38,25.37,25.37v4.26h-6.57c.31-1.38.47-2.81.47-4.26,0-10.63-8.65-19.28-19.28-19.28s-19.28,8.65-19.28,19.28c0,1.45.16,2.88.47,4.26h-6.57v-4.26c0-13.99,11.38-25.37,25.37-25.37m0-6c-17.32,0-31.37,14.04-31.37,31.37v10.26h22.95c-2.96-2.43-4.86-6.13-4.86-10.26,0-7.33,5.94-13.28,13.28-13.28s13.28,5.94,13.28,13.28c0,4.14-1.89,7.83-4.86,10.26h22.95v-10.26c0-17.32-14.04-31.37-31.37-31.37h0Z">
+                            </path>
+                            <line class="cls-2" x1="51.2" x2="92.63" y1="81.79" y2="81.79"></line>
+                            <line class="cls-2" x1="51.2" x2="92.63" y1="86.44" y2="86.44"></line>
+                            <path class="cls-1"
+                                  d="m72,5.35c36.75,0,66.65,29.9,66.65,66.65s-29.9,66.65-66.65,66.65S5.35,108.75,5.35,72,35.25,5.35,72,5.35Zm0,126.69c33.1,0,60.04-26.93,60.04-60.04S105.1,11.96,72,11.96,11.96,38.9,11.96,72s26.93,60.04,60.04,60.04Z">
+                            </path>
+                        </svg>
+                        <span>Store and Event Locator</span></a></li>
+                    <li class="header__nav-item"><a class="header__nav-link" href="#">
+                        <svg class="gray-logo" fill="none" height="16" name="cardDatabase" viewBox="0 0 24 24"
+                             width="16">
+                            <path
+                                    d="M20.2017 5.65333C20.2017 3.37 16.675 1.64833 12 1.64833C7.32501 1.64833 3.79834 3.37 3.79834 5.65333C3.79834 5.66833 3.80001 5.685 3.80001 5.7C3.80001 5.70833 3.79834 5.715 3.79834 5.72166V18.92C3.79834 19.2383 3.91001 19.545 4.11501 19.7867C4.76667 20.5583 6.83667 22.3517 12 22.3517C17.1633 22.3517 19.2333 20.5567 19.885 19.7867C20.0883 19.545 20.2017 19.2367 20.2017 18.92V5.72166C20.2017 5.72166 20.2 5.70666 20.2 5.7C20.2 5.685 20.2017 5.66833 20.2017 5.65333ZM19.035 10.8517C18.25 11.6333 16.2667 13 12 13C11.2883 13 10.605 12.9617 9.96834 12.8867C9.87501 12.8767 9.79501 12.9417 9.78334 13.0333C9.77334 13.125 9.83834 13.2083 9.93001 13.2183C10.58 13.295 11.2767 13.3333 12 13.3333C16.025 13.3333 18.0767 12.165 19.035 11.3233V12.495C18.665 12.9533 16.9317 14.6983 12 14.6983C7.06834 14.6983 5.32667 12.945 4.96501 12.4967V7.775C6.37501 8.925 8.94001 9.66166 12 9.66166C15.06 9.66166 17.625 8.925 19.035 7.775V10.8533V10.8517ZM12 2.815C16.145 2.815 19.035 4.31166 19.035 5.65333C19.035 6.995 16.1467 8.49166 12 8.49166C7.85334 8.49166 4.96501 6.995 4.96501 5.65333C4.96501 4.31166 7.85334 2.815 12 2.815ZM18.9933 19.0367C18.5667 19.5417 16.8033 21.1883 12 21.1883C7.19667 21.1883 5.43167 19.5417 5.00667 19.0367C4.98001 19.005 4.96501 18.965 4.96501 18.9217V18.0683C5.92334 18.9617 7.97501 20.1967 12 20.1967C13.0083 20.1967 13.9567 20.1167 14.8183 19.96C14.9083 19.9433 14.9683 19.8567 14.9517 19.7667C14.935 19.6767 14.85 19.615 14.7583 19.6333C13.915 19.7867 12.9883 19.865 12 19.865C7.73167 19.865 5.74834 18.4133 4.96501 17.585V14.075C6.08334 14.8933 8.21001 15.8667 12 15.8667C15.79 15.8667 17.9167 14.8933 19.035 14.075V18.9233C19.035 18.9667 19.02 19.0067 18.9933 19.0383V19.0367Z">
+                            </path>
+                            <path
+                                    d="M7.1309 11.9192C7.29294 11.5281 7.10717 11.0796 6.71599 10.9175C6.3248 10.7555 5.87632 10.9413 5.71429 11.3325C5.55225 11.7236 5.73802 12.1721 6.12921 12.3342C6.52039 12.4962 6.96887 12.3104 7.1309 11.9192Z">
+                            </path>
+                            <path
+                                    d="M8.15505 13.0733C8.37228 13.0733 8.54839 12.8972 8.54839 12.68C8.54839 12.4628 8.37228 12.2867 8.15505 12.2867C7.93782 12.2867 7.76172 12.4628 7.76172 12.68C7.76172 12.8972 7.93782 13.0733 8.15505 13.0733Z">
+                            </path>
+                            <path
+                                    d="M18.2266 17.275L17.8566 17.5333C17.8366 17.5483 17.8232 17.5717 17.8232 17.5967V18.9383C17.8232 19 17.8932 19.0367 17.9432 19.0017L18.3132 18.7433C18.3332 18.7283 18.3466 18.705 18.3466 18.68V17.3383C18.3466 17.2767 18.2766 17.24 18.2266 17.275Z">
+                            </path>
+                            <path
+                                    d="M17.2216 17.8583L16.8549 18.0517C16.8299 18.065 16.8132 18.0917 16.8132 18.12V19.4733C16.8132 19.5317 16.8749 19.57 16.9266 19.5417L17.2932 19.3483C17.3182 19.335 17.3349 19.3083 17.3349 19.28V17.9267C17.3349 17.8683 17.2732 17.83 17.2216 17.8583Z">
+                            </path>
+                            <path
+                                    d="M10.1566 4.51167H13.8416C13.9566 4.51167 14.0499 4.435 14.0499 4.34167C14.0499 4.24834 13.9566 4.17167 13.8416 4.17167H10.1566C10.0416 4.17167 9.94824 4.24834 9.94824 4.34167C9.94824 4.435 10.0416 4.51167 10.1566 4.51167Z">
+                            </path>
+                            <path
+                                    d="M8.44995 5.65667H15.5516C15.69 5.65667 15.8016 5.565 15.8016 5.45167C15.8016 5.33833 15.69 5.24667 15.5516 5.24667H8.44995C8.31162 5.24667 8.19995 5.33833 8.19995 5.45167C8.19995 5.565 8.31162 5.65667 8.44995 5.65667Z">
+                            </path>
+                            <path
+                                    d="M14.1567 6.325H9.84172C9.68005 6.325 9.55005 6.43166 9.55005 6.56333C9.55005 6.695 9.68005 6.80166 9.84172 6.80166H14.1567C14.3184 6.80166 14.4484 6.695 14.4484 6.56333C14.4484 6.43166 14.3184 6.325 14.1567 6.325Z">
+                            </path>
+                        </svg>
+                        <span>Card Database</span></a></li>
+                    <li class="header__nav-item"><a class="header__nav-link" href="#">
+                        <svg aria-hidden="true" class="gray-logo-portal" data-slot="icon" fill="none"
+                             stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" stroke-linecap="round"
+                                  stroke-linejoin="round">
+                            </path>
+                        </svg>
+                        <span>Player Portal</span></a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <button class="header__language">
+                    <span>English</span>
+                    <svg aria-hidden="true" class="nav-arrow" data-slot="icon" fill="currentColor"
+                         viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd"
+                              d="M4.516 7.548c0.436-0.446 1.043-0.481 1.576 0l3.908 3.747 3.908-3.747c0.533-0.481 1.141-0.446 1.574 0 0.436 0.445 0.408 1.197 0 1.615-0.406 0.418-4.695 4.502-4.695 4.502-0.217 0.223-0.502 0.335-0.787 0.335s-0.57-0.112-0.789-0.335c0 0-4.287-4.084-4.695-4.502s-0.436-1.17 0-1.615z"
+                              fill-rule="evenodd"></path>
+                    </svg>
+                </button>
+                <button aria-label="Open menu" class="header__menu"></button>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<nav aria-label="Profile navigation" class="header__secondary container">
+    <ul class="header__secondary-list">
+        <li class="header__secondary-item"><a class="header__secondary-link" href="#">Overview</a></li>
+        <li class="header__secondary-item"><a class="header__secondary-link" href="#">My Cards</a></li>
+        <li class="header__secondary-item"><a class="header__secondary-link" href="#">My Decks</a></li>
+        <li class="header__secondary-item"><a class="header__secondary-link header__secondary-link--active" href="#">Card
+            List</a></li>
+        <li class="header__secondary-item"><a class="header__secondary-link" href="#">Build A Deck</a></li>
+        <li class="header__secondary-item"><a class="header__secondary-link" href="#">Featured Decks</a></li>
+        <li class="header__secondary-item"><a class="header__secondary-link" href="#">Leaderboard</a></li>
+    </ul>
+</nav>
+
+<section class="header__card-list">
+    <div class="header__card-list-content container">
+        <h1 class="header__title">Card List</h1>
+        <a class="header__cta btn btn--primary btn--swh" href="#">
+            <span class="btn__text">Build A Deck</span>
+            <div class="btn__bg">
+                <img alt="" class="btn__bg-left" decoding="async" src="src/swh_button_blue_l.svg">
+                <img alt="" class="btn__bg-center" decoding="async" src="src/swh_button_blue_m.svg">
+                <img alt="" class="btn__bg-right" decoding="async" src="src/swh_button_blue_r.svg">
+            </div>
+        </a>
+    </div>
+</section>
+
+
+<aside class="header__search sidebar">
+    <div class="search-container container">
+        <div class="search-layout">
+
+            <!-- Блок поиска (занимает 3/4 на десктопе) -->
+            <div class="search-group search-group--main">
+                <div class="input-wrapper">
+                    <!-- Иконка поиска (SVG) -->
+                    <svg class="search-icon" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd"
+                              d="M10.5 3.75a6.75 6.75 0 1 0 0 13.5 6.75 6.75 0 0 0 0-13.5ZM2.25 10.5a8.25 8.25 0 1 1 14.59 5.28l4.69 4.69a.75.75 0 1 1-1.06 1.06l-4.69-4.69A8.25 8.25 0 0 1 2.25 10.5Z"
+                              fill-rule="evenodd"></path>
+                    </svg>
+                    <input class="search-form__input" id="search" inputmode="text" placeholder="Search..." type="text">
+                </div>
+            </div>
+
+            <div class="search-actions">
+
+                <div class="search-group search-group--sort">
+                    <label class="search-label" for="sort">Sort</label>
+                    <div class="select-wrapper">
+                        <select class="search-form__select" id="sort">
+                            <option value="number-asc">Card Number (Low-High)</option>
+                            <option value="number-desc">Card Number (High-Low)</option>
+                            <option value="name-asc">Card Name (A-Z)</option>
+                            <option value="name-desc">Card Name (Z-A)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button aria-controls="filters-drawer" aria-expanded="false" class="btn btn--secondary filter-btn"
+                        id="filters-btn"
+                        type="button">
+                    <svg class="btn-icon" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 0 1-.659 1.591l-5.432 5.432a2.25 2.25 0 0 0-.659 1.591v2.927a2.25 2.25 0 0 1-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 0 0-.659-1.591L3.659 7.409A2.25 2.25 0 0 1 3 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0 1 12 3Z" stroke-linecap="round"
+                              stroke-linejoin="round">
+                        </path>
+                    </svg>
+                    Filters
+                </button>
+            </div>
+
+        </div>
+    </div>
+</aside>
+
+<main class="main">
+    <div class="view-btn__container container">
+
+        <button aria-label="Grid view" aria-pressed="true" class="view-btn" data-view="grid" type="button">
+            <svg class="view-btn__svg" fill="none" height="24" name="grid" viewBox="0 0 512 512" width="24">
+                <path d="M80 80v96h96V80H80zM32 80c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H80c-26.5 0-48-21.5-48-48V80zM80 336v96h96V336H80zm-48 0c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H80c-26.5 0-48-21.5-48-48V336zM432 80H336v96h96V80zM336 32h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H336c-26.5 0-48-21.5-48-48V80c0-26.5 21.5-48 48-48zm0 304v96h96V336H336zm-48 0c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H336c-26.5 0-48-21.5-48-48V336z"></path>
+            </svg>
+        </button>
+
+        <button aria-label="List view" aria-pressed="false" class="view-btn" data-view="list" type="button">
+            <svg class="view-btn__svg" fill="none" height="24" name="list" viewBox="0 0 512 512" width="24">
+                <path d="M40 48C26.7 48 16 58.7 16 72v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V72c0-13.3-10.7-24-24-24H40zM184 72c-13.3 0-24 10.7-24 24s10.7 24 24 24H488c13.3 0 24-10.7 24-24s-10.7-24-24-24H184zm0 160c-13.3 0-24 10.7-24 24s10.7 24 24 24H488c13.3 0 24-10.7 24-24s-10.7-24-24-24H184zm0 160c-13.3 0-24 10.7-24 24s10.7 24 24 24H488c13.3 0 24-10.7 24-24s-10.7-24-24-24H184zM16 232v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V232c0-13.3-10.7-24-24-24H40c-13.3 0-24 10.7-24 24zM40 368c-13.3 0-24 10.7-24 24v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V392c0-13.3-10.7-24-24-24H40z"></path>
+            </svg>
+        </button>
+
+    </div>
+
+    <div class="main__container container">
+
+        <section aria-label="Card categories" class="tabs">
+            <div class="tabs__mobile">
+                <label class="visually-hidden" for="category-select">Select a category</label>
+                <select class="tabs__select" id="category-select">
+                    <option value="leaders">Leaders (${LeadersCount})</option>
+                    <option value="bases">Bases (${BasesCount})</option>
+                    <option value="others">Units, Events & Upgrades (${OthersCount})</option>
+                </select>
+            </div>
+
+            <nav aria-label="Card categories" class="tabs__desktop">
+                <button ${LeadersAriaCurrent} class="tabs__btn${LeadersTabClass}" data-category="leaders" type="button">
+                    <span class="tabs__name">Leaders</span>
+                    <span class="tabs__count">${LeadersCount}</span>
+                </button>
+                <button ${BasesAriaCurrent} class="tabs__btn${BasesTabClass}" data-category="bases" type="button">
+                    <span class="tabs__name">Bases</span>
+                    <span class="tabs__count">${BasesCount}</span>
+                </button>
+                <button ${OthersAriaCurrent} class="tabs__btn${OthersTabClass}" data-category="others" type="button">
+                    <span class="tabs__name">Units, Events & Upgrades</span>
+                    <span class="tabs__count">${OthersCount}</span>
+                </button>
+            </nav>
+        </section>
+
+        <div class="popup-overlay" hidden id="card-popup"></div>
+
+        <section class="gallery">
+            <p ${StatusHiddenAttribute} class="gallery__status" id="status" role="status">Loading cards…</p>
+            <ul ${GalleryHiddenAttribute} class="gallery__list" id="gallery-list">
+                $foreach(var card in Cards)
+                <li class="gallery__item">
+                    <article class="card"><a aria-label="View ${card.Name} card details" class="card__link" data-cid="${card.Id}"
+                                             href="?cid=${card.Id}"><img alt="${card.Alt}"
+                                                                                              class="${card.ImageClass}"
+                                                                                              loading="lazy"
+                                                                                              src="${card.ImageUrl}"></a>
+                    </article>
+                </li>
+                $endfor
+            </ul>
+            <script id="catalog-initial-state" type="application/json">${
+                InitialStateJson
+            }</script>
+            <div class="card-table-wrap" hidden id="card-table"></div>
+            <div ${EmptyHiddenAttribute} class="gallery__empty" id="empty">
+                <p class="gallery__empty-title">No cards found</p>
+                <p class="gallery__empty-text">Try changing the search query or clearing the filters.</p>
+                <button class="gallery__empty-btn" id="empty-reset" type="button">Clear filters</button>
+            </div>
+        </section>
+
+        <section aria-label="Pagination" class="pagination">
+            <div class="pagination__container">
+
+                <div class="pagination__info">
+                    <span class="pagination__text" id="results-count">${ResultsLabel}</span>
+                </div>
+
+                <nav aria-label="Pages" class="pagination__controls">
+                    <div class="pagination__numbers" id="pagination-numbers"></div>
+
+                    <div class="pagination__goto">
+                        <label class="pagination__label" for="goto-page">Go to page</label>
+                        <input aria-label="Go to specific page" class="pagination__input" id="goto-page" max="5" min="1" placeholder="1"
+                               type="number">
+                    </div>
+                </nav>
+
+                <div class="pagination__per-page">
+                    <select aria-label="Cards per page" class="pagination__select" id="per-page" name="per-page">
+                        <option value="20">20 per page</option>
+                        <option selected value="40">40 per page</option>
+                        <option value="60">60 per page</option>
+                    </select>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer aria-labelledby="footer-heading" class="footer">
+    <h2 class="visually-hidden" id="footer-heading">Footer</h2>
+
+    <div class="footer__container container">
+
+        <div class="footer__top">
+            <a aria-label="Star Wars: Unlimited Home" class="footer__logo" href="/">
+                <img alt="Star Wars: Unlimited logo" class="footer__logo-img" height="64" loading="lazy" src="src/logo.png"
+                     width="90">
+            </a>
+
+            <div class="footer__columns">
+                <div class="footer__column">
+                    <h3 class="footer__column-title">Resources</h3>
+                    <ul class="footer__link-list">
+                        <li class="footer__link-item"><a class="footer__link" href="/retailers">For Retailers</a></li>
+                        <li class="footer__link-item"><a class="footer__link" href="/media-kit">Marketing Materials</a>
+                        </li>
+                        <li class="footer__link-item"><a class="footer__link" href="/about">Who We Are</a></li>
+                        <li class="footer__link-item"><a class="footer__link" href="/organized-play#links">Code of
+                            Conduct</a>
+                        </li>
+                        <li class="footer__link-item"><a class="footer__link" href="/support">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__column-title">Legal</h3>
+                    <ul class="footer__link-list">
+                        <li class="footer__link-item"><a class="footer__link" href="/privacy-policy">Privacy Policy</a>
+                        </li>
+                        <li class="footer__link-item"><a class="footer__link" href="/terms-of-use">Terms Of Use</a></li>
+                        <li class="footer__link-item"><a class="footer__link" href="#">Edit Tracking Preferences</a>
+                        </li>
+                        <li class="footer__link-item"><a class="footer__link" href="/legal">Legal Information</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="footer__social">
+                <ul class="footer__social-list">
+                    <li class="footer__social-item">
+                        <a aria-label="Instagram" class="footer__social-link" href="https://www.instagram.com/UnlimitedFFG"
+                           rel="noopener noreferrer" target="_blank">
+                            <svg fill="none" height="24" stroke="#2563EB" stroke-width="1.5"
+                                 viewBox="0 0 24 24"
+                                 width="24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 2.5H7a5 5 0 0 0-5 5v10a5 5 0 0 0 5 5h10a5 5 0 0 0 5-5v-10a5 5 0 0 0-5-5z"></path>
+                                <path d="M16 11.87a4 4 0 1 1-7.914 1.173A4 4 0 0 1 16 11.87zM17.5 7h.01"></path>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="footer__social-item">
+                        <a aria-label="Facebook" class="footer__social-link" href="https://www.facebook.com/UnlimitedFFG/"
+                           rel="noopener noreferrer" target="_blank">
+                            <svg fill="#2563EB" height="24" viewBox="0 0 24 24" width="24"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                        d="M16.5 6h-3a1 1 0 0 0-1 1v3h4a.35.35 0 0 1 .34.46l-.74 2.2a.5.5 0 0 1-.47.34H12.5v7.5a.5.5 0 0 1-.5.5H9.5a.5.5 0 0 1-.5-.5V13H7.5a.5.5 0 0 1-.5-.5v-2a.5.5 0 0 1 .5-.5H9V7a4 4 0 0 1 4-4h3.5a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5">
+                                </path>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="footer__social-item">
+                        <a aria-label="YouTube"
+                           class="footer__social-link" href="https://www.youtube.com/watch?v=0mscZBVRiX0&list=PLBS8yOLcZ_ed1qgysmDWJjVzAqiVj8P71" rel="noopener noreferrer" target="_blank">
+                            <svg fill="#2563EB" height="24" viewBox="0 0 461 461" width="24"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                        d="M365.257 67.393H95.744C42.866 67.393 0 110.259 0 163.137v134.728c0 52.878 42.866 95.744 95.744 95.744h269.513c52.878 0 95.744-42.866 95.744-95.744V163.137c0-52.878-42.866-95.744-95.744-95.744m-64.751 169.663-126.06 60.123c-3.359 1.602-7.239-.847-7.239-4.568V168.607c0-3.774 3.982-6.22 7.348-4.514l126.06 63.881c3.748 1.899 3.683 7.274-.109 9.082">
+                                </path>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="footer__social-item">
+                        <a aria-label="Bluesky" class="footer__social-link"
+                           href="https://bsky.app/profile/unlimitedffg.bsky.social"
+                           rel="noopener noreferrer" target="_blank">
+                            <svg fill="#2563EB" height="24" viewBox="0 0 300 300" width="24"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                        d="M150 0C67.16 0 0 67.16 0 150s67.16 150 150 150 150-67.16 150-150S232.84 0 150 0m0 288.22c-76.22 0-138.22-62.01-138.22-138.22S73.78 11.78 150 11.78 288.22 73.79 288.22 150 226.21 288.22 150 288.22">
+                                </path>
+                                <path
+                                        d="M236.24 87.13c-1.98-8.32-7.12-13.65-20.32-9.98-4.5 1.25-8.73 3.32-12.59 5.96C182.98 97 164.96 120.08 150 147.24c-14.97-27.16-32.99-50.25-53.33-64.13-3.86-2.63-8.09-4.7-12.59-5.96-13.2-3.67-18.34 1.66-20.32 9.98-.64 2.68-.83 5.44-.73 8.2.17 4.48.37 8.96.62 13.43.39 6.98.89 13.96 1.73 20.91.57 4.73 1.3 9.46 2.49 14.07.82 3.15 1.86 6.27 3.4 9.14 3.4 6.36 9.2 11.24 15.9 13.83 7.45 2.88 15.64 3.6 23.56 3.52-20.23 5.48-27.98 13.97-28.34 24.24-.14 3.97.96 7.88 2.87 11.36 12.82 23.22 38.2 31.84 51.03 13.4 6.37-9.33 11.18-18.77 13.7-28.37 2.52 9.6 7.33 19.04 13.7 28.37 12.84 18.43 38.21 9.82 51.03-13.4 1.92-3.47 3.01-7.39 2.87-11.36-.36-10.27-8.11-18.76-28.34-24.24 7.92.08 16.11-.64 23.56-3.52 6.69-2.59 12.5-7.47 15.9-13.83 1.54-2.88 2.59-5.99 3.4-9.14 1.19-4.61 1.92-9.35 2.49-14.07.84-6.94 1.34-13.92 1.73-20.91.25-4.48.45-8.95.62-13.43.1-2.75-.09-5.52-.73-8.2Z">
+                                </path>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="footer__text">© &amp; ™ Lucasfilm Ltd.<br>© 2025 Fantasy Flight Publishing, Inc. Fantasy
+                    Flight Games and the FFG logo are ® of
+                    Fantasy Flight Publishing, Inc. All rights reserved.</p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<div aria-hidden="true" class="drawer" id="filters-drawer"></div>
+
+</body>
+
+</html>
