@@ -3,7 +3,7 @@
   "Path": "connection",
   "ConnectionString": "Host=localhost;Port=5436;Database=swu_schema_test;Username=postgres;Password=postgres;",
   "AdminEmail": "admin@local.ru",
-  "AdminHash": "",
-  "AdminSalt": "",
+  "AdminHash": "r36wtcPitRvaRabqjCrqn8v7wv9rbe7oIlkA3t4Wihk",
+  "AdminSalt": "mmTwFlKpQ0mht0UMXxQVQw==",
   "AdminPasswordIterations": 600000
 }
